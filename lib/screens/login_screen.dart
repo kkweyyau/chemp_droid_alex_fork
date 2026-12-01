@@ -1,14 +1,12 @@
-
-
 import 'package:auto_route/annotations.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nuikit/models/onboarding_model.dart';
 import 'package:nuikit/nuikit.dart';
-import 'package:nuikit/models/widgets/custom_field_widget.dart';
-import 'package:nuikit/models/widgets/password_field_widget.dart';
-import 'package:nuikit/models/widgets/connect_with_widget.dart';
+import 'package:nuikit/widgets/custominput_widget.dart';
+import 'package:nuikit/widgets/password_field_widget.dart';
+import 'package:nuikit/widgets/connect_with_widget.dart';
 
 
 
@@ -102,7 +100,7 @@ class LoginScreen extends StatelessWidget{
                   horizontal: (375-263)/2,
                   vertical: 16
               ),
-              child: CustomFieldWidget(
+              child: CustominputWidget(
                   text_hint: 'Email',
                   controller: TextEditingController()
               ),
@@ -112,9 +110,10 @@ class LoginScreen extends StatelessWidget{
                     horizontal: (375-263)/2,
                     vertical: 16
                 ),
-                child: PasswordFieldwidget(
+                child: CustominputWidget(
                     controller: TextEditingController(),
-                    hintText: 'Password'
+                    text_hint: 'Password',
+                    obscureText: true,
                 )
             ),
             Padding(

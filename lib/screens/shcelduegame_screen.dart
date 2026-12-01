@@ -1,19 +1,26 @@
+import 'dart:convert';
+
+import 'package:api_lib/api/api_client.dart';
 import 'package:auto_route/annotations.dart';
+import 'package:chemp_droid/getme_abstraction.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:nuikit/models/widgets/button_widget.dart';
-import 'package:nuikit/models/widgets/custom_field_widget.dart';
-import 'package:nuikit/models/widgets/checkbox_widget.dart';
+import 'package:nuikit/widgets/button_widget.dart';
+import 'package:nuikit/widgets/custom_field_widget.dart';
+import 'package:nuikit/widgets/checkbox_widget.dart';
 import 'package:nuikit/nuikit.dart';
-
+import 'package:dio/dio.dart';
 
 @RoutePage()
 class ShcelduegameScreen extends StatelessWidget {
 
+  final UserInfoRepository repository = NetworkUserInfoRepository(
+    ApiClient(Dio()),
+    'Yeoe_czBGCRG3ICChlOKiLfPP4eqU1n6RGsAsfPbenE',
+  );
 
 
-
-  const ShcelduegameScreen({
+  ShcelduegameScreen({
     super.key,
 
 
@@ -231,7 +238,14 @@ class ShcelduegameScreen extends StatelessWidget {
                   widht: 224,
                   height: 58,
                   text: "Publish",
-                  onTap: (){}
+                  onTap: () async {
+                          try {
+                            final user = await repository.GetUserInfo(1);
+                            debugPrint(jsonEncode(user.toJson()));
+                          } on DioException catch (error) {
+                          debugPrint('HTTP ${error.response?.statusCode}');
+                        }
+                  }
               ),
 
             )

@@ -1,13 +1,9 @@
-
-
-
-
 import 'package:auto_route/annotations.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nuikit/nuikit.dart';
-import 'package:nuikit/models/widgets/menu_component_widget.dart';
-import 'package:nuikit/models/widgets/avatar_widget.dart';
+import 'package:nuikit/widgets/menu_component_widget.dart';
+import 'package:nuikit/widgets/avatar_widget.dart';
 
 
 @RoutePage()

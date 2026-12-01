@@ -1,5 +1,5 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format width=80
+// GENERATED CODE - DO NOT MODIFY BY HAND
 
 // **************************************************************************
 // AutoRouterGenerator
@@ -164,16 +164,44 @@ class OnboardingRoute extends PageRouteInfo<void> {
 
 /// generated route for
 /// [ShcelduegameScreen]
-class ShcelduegameRoute extends PageRouteInfo<void> {
-  const ShcelduegameRoute({List<PageRouteInfo>? children})
-    : super(ShcelduegameRoute.name, initialChildren: children);
+class ShcelduegameRoute extends PageRouteInfo<ShcelduegameRouteArgs> {
+  ShcelduegameRoute({Key? key, List<PageRouteInfo>? children})
+    : super(
+        ShcelduegameRoute.name,
+        args: ShcelduegameRouteArgs(key: key),
+        initialChildren: children,
+      );
 
   static const String name = 'ShcelduegameRoute';
 
   static PageInfo page = PageInfo(
     name,
     builder: (data) {
-      return const ShcelduegameScreen();
+      final args = data.argsAs<ShcelduegameRouteArgs>(
+        orElse: () => const ShcelduegameRouteArgs(),
+      );
+      return ShcelduegameScreen(key: args.key);
     },
   );
+}
+
+class ShcelduegameRouteArgs {
+  const ShcelduegameRouteArgs({this.key});
+
+  final Key? key;
+
+  @override
+  String toString() {
+    return 'ShcelduegameRouteArgs{key: $key}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ShcelduegameRouteArgs) return false;
+    return key == other.key;
+  }
+
+  @override
+  int get hashCode => key.hashCode;
 }

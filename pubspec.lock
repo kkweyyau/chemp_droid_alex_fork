@@ -25,6 +25,15 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.3"
+  api_lib:
+    dependency: "direct main"
+    description:
+      path: "."
+      ref: HEAD
+      resolved-ref: "21a1241680dd61ed2d7db1761bcb707b1841e6ac"
+      url: "https://github.com/nghtcr66-svg/api_lib.git"
+    source: git
+    version: "0.0.1"
   args:
     dependency: transitive
     description:
@@ -193,6 +202,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.14"
+  dio:
+    dependency: transitive
+    description:
+      name: dio
+      sha256: "852ec3b48cc431ac04fff978413c541502b67ffc3e26921e74e3d994694192c1"
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.11.1"
+  dio_web_adapter:
+    dependency: transitive
+    description:
+      name: dio_web_adapter
+      sha256: "3a1b2cd7be71086f38504956e3ebcd2837288d231ff454bafa78021244102bfc"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.2"
   fake_async:
     dependency: transitive
     description:
@@ -405,7 +430,7 @@ packages:
     description:
       path: "."
       ref: HEAD
-      resolved-ref: d5f6bee68dca9ac6ca7f1d9f0ae16cc639591cfb
+      resolved-ref: "3c14fd9654ad793915a7662b70d6bbcf15849e35"
       url: "https://github.com/nghtcr66-svg/UIKit.git"
     source: git
     version: "0.0.1"
@@ -449,6 +474,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.7.0"
+  retrofit:
+    dependency: transitive
+    description:
+      name: retrofit
+      sha256: d700c1e7599bc6327cbe19ec7a2c87b595f6063ce888e8015f30cab655972331
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.10.0"
   shelf:
     dependency: transitive
     description:
