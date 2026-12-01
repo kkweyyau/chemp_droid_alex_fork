@@ -2,9 +2,9 @@ import 'package:auto_route/annotations.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nuikit/nuikit.dart';
-import 'package:nuikit/models/widgets/view_all_widget.dart';
-import 'package:nuikit/models/widgets/combat_widget.dart';
-import 'package:nuikit/models/widgets/popular_widget.dart';
+import 'package:nuikit/widgets/view_all_widget.dart';
+import 'package:nuikit/widgets/combat_widget.dart';
+import 'package:nuikit/widgets/popular_widget.dart';
 
 
 

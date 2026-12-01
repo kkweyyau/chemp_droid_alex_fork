@@ -1,9 +1,9 @@
 import 'package:auto_route/annotations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:nuikit/models/widgets/button_widget.dart';
-import 'package:nuikit/models/widgets/custom_field_widget.dart';
-import 'package:nuikit/models/widgets/checkbox_widget.dart';
+import 'package:nuikit/widgets/button_widget.dart';
+import 'package:nuikit/widgets/custom_field_widget.dart';
+import 'package:nuikit/widgets/checkbox_widget.dart';
 import 'package:nuikit/nuikit.dart';
 
 
