@@ -430,7 +430,7 @@ packages:
     description:
       path: "."
       ref: HEAD
-      resolved-ref: "9bc91f1e4d645665c3eb93eb62dde706b4babbe5"
+      resolved-ref: c64f44576f6dbdf9c457d093f65765028e5921ba
       url: "https://github.com/nghtcr66-svg/UIKit.git"
     source: git
     version: "0.0.1"
