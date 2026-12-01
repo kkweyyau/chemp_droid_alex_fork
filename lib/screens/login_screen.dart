@@ -4,7 +4,11 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nuikit/models/onboarding_model.dart';
 import 'package:nuikit/nuikit.dart';
+
 import 'package:nuikit/widgets/custominput_widget.dart';
+
+import 'package:nuikit/widgets/custom_field_widget.dart';
+
 import 'package:nuikit/widgets/password_field_widget.dart';
 import 'package:nuikit/widgets/connect_with_widget.dart';
 

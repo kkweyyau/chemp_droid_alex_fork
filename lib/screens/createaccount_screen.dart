@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:nuikit/models/onboarding_model.dart';
 import 'package:nuikit/nuikit.dart';
 import 'package:nuikit/widgets/custom_field_widget.dart';
+
+import 'package:nuikit/widgets/custominput_widget.dart';
 import 'package:nuikit/widgets/phone_field_widget.dart';
 import 'package:nuikit/widgets/password_field_widget.dart';
 
@@ -43,7 +45,7 @@ class CreateAccountScreen extends StatelessWidget{
             )
         ),
       ),
-      picture_path: 'assets/4.png'
+      picture_path: 'packages/nuikit/assets/images/4.png'
   );
 
 
@@ -57,11 +59,12 @@ class CreateAccountScreen extends StatelessWidget{
       body: SingleChildScrollView(
         child: Center(
           child: Column(
+            mainAxisAlignment: MainAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               //---------------------Картинка--------------------------------
               Padding(
                 padding: EdgeInsetsGeometry.only(
-                    left: (375-324-10),
                     top: 78.0
                 ),
                 child: Image.asset(formdata.picture_path),
@@ -70,7 +73,7 @@ class CreateAccountScreen extends StatelessWidget{
               Padding(
                 padding: EdgeInsetsGeometry.only(
                   top: 40.0,
-                  right: 375-204-((375-174)/2),
+                  left: 52,
                 ),
                 child: Text(
                     formdata.text_title,
@@ -82,30 +85,35 @@ class CreateAccountScreen extends StatelessWidget{
               Padding(
                 padding: EdgeInsetsGeometry.only(
                   top: 40.0,
-                  left: 24.0,
+                  left: 52,
                 ),
                 child: Text(
                     formdata.text_desc,
                     textAlign: TextAlign.center,
-                    style: AppTypography.MainPoppins
+                    style: AppTypography.Caption2_Regular
                 ),
               ),
               //------------Поле Имя---------------------------------------
-              Padding(
-                padding: EdgeInsetsGeometry.symmetric(
-                    horizontal: (375-263)/2,
-                    vertical: 24
-                ),
-                child: CustomFieldWidget(
-                    text_hint: 'Full Name',
-                    controller: TextEditingController()
+              Align(
+                alignment: Alignment.center,
+                child: Padding(
+                  padding: EdgeInsetsGeometry.only(
+                      left: 52,
+                      top: 24,
+                      right: 60
+                  ),
+                  child: CustomFieldWidget(
+                      text_hint: 'Full Name',
+                      controller: TextEditingController()
+                  ),
                 ),
               ),
               //-----------Поле юзернейм-------------------------------------------
               Padding(
-                padding: EdgeInsetsGeometry.symmetric(
-                    horizontal: (375-263)/2,
-                    vertical: 24
+                padding: EdgeInsetsGeometry.only(
+                    left: 52,
+                    top: 24,
+                    right: 60
                 ),
                 child: CustomFieldWidget(
                     text_hint: 'User Name',
@@ -114,22 +122,23 @@ class CreateAccountScreen extends StatelessWidget{
               ),
               //--------Номер телефона---------------------------------------------
               Padding(
-                  padding: EdgeInsetsGeometry.symmetric(
-                      horizontal: (375-263)/2,
-                      vertical: 24
+                  padding: EdgeInsetsGeometry.only(
+                      left: 52,
+                      top: 24,
+                      right: 60
                   ),
                   child: PhoneFieldModel(
-                    phoneRegWight: 35,
-                    phoneController:TextEditingController() ,
+                    phoneController: TextEditingController(),
                     regController: TextEditingController(),
-                    phoneWight: 210,
-                  )
+                    phoneWight: 33,
+                    phoneRegWight: 210)
               ),
               //-------Пароль----------------------------------------------
               Padding(
-                  padding: EdgeInsetsGeometry.symmetric(
-                      horizontal: (375-263)/2,
-                      vertical: 24
+                  padding: EdgeInsetsGeometry.only(
+                      left: 52,
+                      top: 24,
+                      right: 60
                   ),
                   child: PasswordFieldwidget(
                       controller: TextEditingController(),
@@ -138,9 +147,10 @@ class CreateAccountScreen extends StatelessWidget{
               ),
               //-------Подтверждение пароля---------------------------------------------------
               Padding(
-                  padding: EdgeInsetsGeometry.symmetric(
-                      horizontal: (375-263)/2,
-                      vertical: 24
+                  padding: EdgeInsetsGeometry.only(
+                      left: 52,
+                      top: 24,
+                      right: 60
                   ),
                   child: PasswordFieldwidget(
                       controller: TextEditingController(),
@@ -148,42 +158,45 @@ class CreateAccountScreen extends StatelessWidget{
                   )
               ),
               //--------------------Кнопка-----------------------------------
-              Padding(
-                padding: EdgeInsetsGeometry.only(
-                  top: 40.0,
-                  left: 3.0,
-                  right: 14.0,
+              Align(
+                alignment: Alignment.center,
+                child: Padding(
+                  padding: EdgeInsetsGeometry.only(
+                    top: 40.0,
+                    left: 3.0,
+                    right: 14.0,
+                  ),
+                  child: formdata.button_widget,
                 ),
-                child: formdata.button_widget,
               ),
               //-------------------Черный текст внизу----------------------------------
-              Padding(
-                padding: EdgeInsetsGeometry.only(
-                  top: 189.0,
-                  left: 16.0,
-                  right: 16.0,
-                ),
-                child: Text(
-                    'Already have an account?',
-                    textAlign: TextAlign.center,
-                    style: AppTypography.MainPoppins
+              Center(
+                child: Padding(
+                  padding: EdgeInsetsGeometry.only(
+                    top: 189.0,
+                  ),
+                  child: Text(
+                      'Already have an account?',
+                      textAlign: TextAlign.center,
+                      style: AppTypography.MainPoppins
+                  ),
                 ),
               ),
               //----------Текст внизу с подчеркиванием----------------------------
-              Padding(
-                padding: EdgeInsetsGeometry.only(
-                  bottom: 36.0,
-                  top: 4.0,
-                  left: 16.0,
-                  right: 16.0,
-                ),
-                child: TextButton(
-                    onPressed: (){context.router.push(LoginRoute());},
-                    child: Text(
-                      'Login',
-                      textAlign: TextAlign.center,
-                      style: AppTypography.MainPoppins.copyWith(color: AppColors.Accent),
-                    )
+              Center(
+                child: Padding(
+                  padding: EdgeInsetsGeometry.only(
+                    bottom: 36.0,
+                    top: 4.0,
+                  ),
+                  child: TextButton(
+                      onPressed: (){context.router.push(LoginRoute());},
+                      child: Text(
+                        'Login',
+                        textAlign: TextAlign.center,
+                        style: AppTypography.MainPoppins.copyWith(color: AppColors.Accent),
+                      )
+                  ),
                 ),
               ),
             ],
